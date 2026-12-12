@@ -1,4 +1,4 @@
-FROM node:23.11.0-slim
+FROM node:26.15.0-slim
 
 ENV RUNNER="runner"
 
